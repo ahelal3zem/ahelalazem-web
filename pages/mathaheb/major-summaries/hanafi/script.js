@@ -102,6 +102,11 @@ const summaries = [
     },
 
     {
+        name: "ملخص تزكية اللسان",
+        link: "https://drive.google.com/file/d/12F8a-S2KS0XRitlJuU8gVr0LPWnXFMfz/view?usp=sharing "
+    },
+
+    {
         name: "ملخص الترجيح المذهبي (اختيارات الشرنبلي و القدوري)",
         link: "https://drive.google.com/file/d/1EYzDYtgb-liOg75_wfPQoy99qJBlt0bv/view?usp=sharing"
     }
