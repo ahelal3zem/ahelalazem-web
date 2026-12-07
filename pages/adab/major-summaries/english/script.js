@@ -15,6 +15,11 @@ const summaries = [
         link: " https://drive.google.com/file/d/1lm6xISCPk3XSyoXZxJiShJ6R_h2jlxlV/view?usp=sharing"
     },
 
+ {
+        name: " اساسيات النطق Pronunciation ",
+        link: "https://drive.google.com/file/d/18sn0jEeXIaX0Ay9hP9Dy7d830LVKXauK/view?usp=sharing"
+    },
+    
     {
         name: " Introduction to literature (mid)",
         link: " https://drive.google.com/file/d/1hH1f0l3lJrZLnoddO_uSLAeYUart3XnB/view?usp=sharing"
