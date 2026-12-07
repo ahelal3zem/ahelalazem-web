@@ -5,7 +5,11 @@ const summaries = [
         link: " https://drive.google.com/file/d/19i5-Zcp5bGgGJhCsn3cK3jCHfRkXlRte/view?usp=sharing"
     },
 
-
+    {
+        name: " ملخص مهارات التواصل باللغة الانجليزية",
+        link: "https://drive.google.com/file/d/1fSazfpzBaHkqQOsrvxd06DULPRbY4_2r/view?usp=sharing"
+    },
+    
     {
         name: "ملخص مدخل الى الحضارة و التاريخ  ",
         link: " https://drive.google.com/file/d/19OZcoLXwZD4bWwnmAphOSadIlFcfM1lp/view?usp=sharing"
