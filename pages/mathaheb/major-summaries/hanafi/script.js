@@ -107,6 +107,11 @@ const summaries = [
     },
 
     {
+        name: "ملخص علوم الحديث ",
+        link: "https://drive.google.com/file/d/1X9yWBHLrme1rX51RfFBZ3_Btnj9fkwmA/view?usp=sharing"
+    },
+    
+    {
         name: "ملخص الترجيح المذهبي (اختيارات الشرنبلي و القدوري)",
         link: "https://drive.google.com/file/d/1EYzDYtgb-liOg75_wfPQoy99qJBlt0bv/view?usp=sharing"
     }
