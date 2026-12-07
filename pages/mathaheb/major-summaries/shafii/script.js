@@ -35,8 +35,16 @@ const summaries = [
         link: "https://drive.google.com/file/d/1BIQBWUZT3vOI8DtijG2wvRB8yzlDF4yB/view?usp=sharing"
     },
 
-    
+    {
+        name: "ملخص رؤوس مسائل العبادات   ",
+        link: "https://drive.google.com/file/d/1jXdtWhqEP0_dgdqdqYEeSVV43tIHJncS/view?usp=sharing "
+    },
 
+     {
+        name: "ملخص علوم الحديث     ",
+        link: "https://drive.google.com/file/d/1uu0eeFGelEkYa9974ggA1WSnU4deW6U-/view?usp=sharing "
+    },
+    
      {
         name: "ملخص فقه النكاح و الطلاق 2",
         link: "https://drive.google.com/file/d/1ghs4TLkoQy8v32NRjqWykCUaQopzvJ6o/view?usp=sharing"
